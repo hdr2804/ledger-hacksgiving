@@ -1,0 +1,1 @@
+{"description":"LEDGER — the agent that keeps receipts on you. A personal accountability clerk living on a Fly.io Sprite.","engines":{"node":">=18"},"license":"MIT","main":"server.js","name":"ledger","private":true,"scripts":{"start":"node server.js","test":"node test/smoke.js"},"version":"1.0.0"}
